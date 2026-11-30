@@ -90,10 +90,15 @@ void loop() {
                  (Espera HIGH + Guard Time)
 ```
 `BUH_SLV_IDLE_ARMED`: Bus en reposo (`HIGH`). Interrupción por flanco de bajada armada.
+
 `BUH_SLV_WAKE_RESET`: La ISR del pin se dispara y se desactiva inmediatamente. Mide el ancho del pulso bajo. Si no cumple `[MIN_RESET, MAX_RESET]`, se descarta por ruido y vuelve a armarse.
+
 `BUH_SLV_ACTIVE_MINE`: Dirección válida (o difusión en escritura). Ejecuta lectura/escritura, calcula CRC8 y envía el ACK.
+
 `BUH_SLV_BLIND_WINDOW`: Trama ajena. Carga `T_min` y `T_max` según la longitud esperada y mantiene desarmada la IRQ para liberar CPU.
+
 `BUH_SLV_REARM_WAIT_IDLE`: Vencido `T_min`, monitorea el bus hasta que permanezca en `HIGH` al menos `BUH_IDLE_GUARD_US` antes de rearmar la IRQ.
+
 ---
 5. Plataformas Soportadas y Mecanismos de IRQ
 ATtiny85 (`__AVR_ATtiny85__`): Usa `PCINT0_vect` sobre los registros `GIMSK`, `PCMSK` y `GIFR`.
