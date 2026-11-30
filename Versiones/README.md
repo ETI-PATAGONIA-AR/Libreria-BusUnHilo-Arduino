@@ -101,11 +101,12 @@ void loop() {
 
 ---
 5. Plataformas Soportadas y Mecanismos de IRQ
-ATtiny85 (`__AVR_ATtiny85__`): Usa `PCINT0_vect` sobre los registros `GIMSK`, `PCMSK` y `GIFR`.
-Arduino UNO / Nano (`__AVR_ATmega328P__`): Soporte en todos los pines vía `PCINT0` (D8-D13), `PCINT1` (A0-A5) y `PCINT2` (D0-D7).
-Arduino Mega 2560 (`__AVR_ATmega2560__`): Interrupciones externas dedicadas (`INTx`) y bancos de puerto `PCINT0` / `PCINT2`.
-ESP8266 / ESP32 (`ESP8266` / `ESP32`): Mapeo con `attachInterrupt` y decorador `IRAM_ATTR` en la ISR.
-STM32 (Futuro): Fallback automático a `update()` mediante sondeo clásico.
+- ATtiny85 (`__AVR_ATtiny85__`): Usa `PCINT0_vect` sobre los registros `GIMSK`, `PCMSK` y `GIFR`.
+- Arduino UNO / Nano (`__AVR_ATmega328P__`): Soporte en todos los pines vía `PCINT0` (D8-D13), `PCINT1` (A0-A5) y `PCINT2` (D0-D7).
+- Arduino Mega 2560 (`__AVR_ATmega2560__`): Interrupciones externas dedicadas (`INTx`) y bancos de puerto `PCINT0` / `PCINT2`.
+- ESP8266 / ESP32 (`ESP8266` / `ESP32`): Mapeo con `attachInterrupt` y decorador `IRAM_ATTR` en la ISR.
+- STM32 (Futuro): Fallback automático a `update()` mediante sondeo clásico.
+
 ---
 6. Lista de Chequeo para Banco de Pruebas
 [ ] Validar con `BusMETER` / Osciloscopio la reducción efectiva del tiempo de atención de interrupciones en esclavos no aludidos.
