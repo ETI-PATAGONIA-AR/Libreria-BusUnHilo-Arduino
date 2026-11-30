@@ -1,6 +1,8 @@
 <a id="top"></a>
-# Libreria-BusUnHilo-Arduino
+# Libreria-BusUnHilo-Arduino 0.1.3
 Librería que nos permite implementar un puerto en modo bidireccional, e incluye un bus de comunicación que nos permite comunicarnos con hasta 254 dispositivos.
+
+**NOTA:** ***Ya esta disponible la version 0.2.0-beta***
 
 *Índice (Language index)*
 
