@@ -110,9 +110,13 @@ void loop() {
 ---
 6. Lista de Chequeo para Banco de Pruebas
 [ ] Validar con `BusMETER` / Osciloscopio la reducción efectiva del tiempo de atención de interrupciones en esclavos no aludidos.
+
 [ ] Probar estabilidad en `BUH_MODO_LENTO` vs. Modo Normal.
+
 [ ] Evaluar el comportamiento durante transmisiones de bloques (`READ_BLOCK` / `WRITE_BLOCK`) de 16 bytes.
+
 [ ] Verificar que la espera de guarda en `REARM_WAIT_IDLE` no pierda la trama inmediata posterior.
+
 ---
 Autor: ETI PATAGONIA | prof.martintorres@educ.ar  
 Repositorios: https://github.com/ETI-PATAGONIA-AR
